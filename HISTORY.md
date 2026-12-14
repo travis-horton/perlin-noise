@@ -12,6 +12,9 @@ This is the whole history of the perlin-noise demo, newest first, written for so
 
 ## December 2026
 
+**perlin-noise #13: library updates retry their merge instead of getting stuck** · [PR #13](https://github.com/travis-horton/perlin-noise/pull/13) · merged 26.1214.1001 · v3.2.7
+- Behind the scenes: the automatic Dependabot merge now retries when another update lands first, so a near-simultaneous pair no longer leaves one waiting by hand.
+
 **perlin-noise #12: Dependabot's updates merge themselves** · [PR #12](https://github.com/travis-horton/perlin-noise/pull/12) · merged 26.1214.0938 · v3.2.6
 - Behind the scenes: a new automatic job merges each library update from Dependabot as soon as it opens, then asks the change-log job to record it, so the updates keep landing without anyone clicking merge.
 
