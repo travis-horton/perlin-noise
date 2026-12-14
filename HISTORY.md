@@ -10,6 +10,11 @@ This is the whole history of the perlin-noise demo, newest first, written for so
 
 *Written from the git history on 26.0925 and checked against the code of each day. From then on, each pull request carries its own entry, and it is added here automatically when the pull request merges.*
 
+## December 2026
+
+**perlin-noise #12: Dependabot's updates merge themselves** · [PR #12](https://github.com/travis-horton/perlin-noise/pull/12) · merged 26.1214.0938 · v3.2.6
+- Behind the scenes: a new automatic job merges each library update from Dependabot as soon as it opens, then asks the change-log job to record it, so the updates keep landing without anyone clicking merge.
+
 ## October 2026
 
 **perlin-noise #11: the change log keeper, refreshed (current checkout step)** · [PR #11](https://github.com/travis-horton/perlin-noise/pull/11) · merged 26.1017.1357 · v3.2.5
